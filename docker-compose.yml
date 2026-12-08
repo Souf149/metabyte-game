@@ -1,0 +1,31 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: apps/backend/Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/workspace
+      - root_node_modules:/workspace/node_modules
+      - backend_node_modules:/workspace/apps/backend/node_modules
+
+  # website:
+  #   # Website configuration
+  #   volumes:
+  #     - .:/workspace
+  #     - root_node_modules:/workspace/node_modules
+  #     - website_node_modules:/workspace/apps/website/node_modules
+
+  # overlay:
+  #   # Overlay configuration
+  #   volumes:
+  #     - .:/workspace
+  #     - root_node_modules:/workspace/node_modules
+  #     - overlay_node_modules:/workspace/apps/overlay/node_modules
+
+volumes:
+  root_node_modules:
+  backend_node_modules:
+  website_node_modules:
+  overlay_node_modules:
