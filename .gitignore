@@ -1,0 +1,108 @@
+
+# ==========================================
+# Dependencies
+# ==========================================
+
+node_modules/
+.pnpm-store/
+
+# ==========================================
+# Build output
+# ==========================================
+
+dist/
+build/
+out/
+coverage/
+.angular/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# ==========================================
+# Logs
+# ==========================================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# Runtime data
+# ==========================================
+
+*.pid
+*.pid.lock
+*.seed
+
+# ==========================================
+# Docker
+# ==========================================
+
+# Local Docker override files
+docker-compose.override.yml
+compose.override.yml
+
+# Local persistent volumes / database files
+data/
+volumes/
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# IDEs and editors
+# ==========================================
+
+# VS Code: keep shared project configuration
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# JetBrains
+.idea/
+
+# Visual Studio
+.vs/
+
+# ==========================================
+# Operating system
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+*.swp
+*.swo
