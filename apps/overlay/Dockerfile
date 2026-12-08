@@ -10,4 +10,4 @@ RUN pnpm install --filter overlay... --frozen-lockfile
 
 WORKDIR /workspace/apps/overlay
 
-CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared build && pnpm exec vite --host 0.0.0.0"]
+CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared dev & pnpm exec vite --host 0.0.0.0"]

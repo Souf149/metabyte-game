@@ -10,4 +10,4 @@ RUN pnpm install --filter website... --frozen-lockfile
 
 WORKDIR /workspace/apps/website
 
-CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared build && pnpm exec ng serve --host 0.0.0.0"]
+CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared dev & pnpm exec ng serve --host 0.0.0.0"]
