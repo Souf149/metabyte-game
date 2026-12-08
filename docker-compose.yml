@@ -4,28 +4,38 @@ services:
       context: .
       dockerfile: apps/backend/Dockerfile
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
     volumes:
       - .:/workspace
-      - root_node_modules:/workspace/node_modules
+      - backend_root_node_modules:/workspace/node_modules
       - backend_node_modules:/workspace/apps/backend/node_modules
 
-  # website:
-  #   # Website configuration
-  #   volumes:
-  #     - .:/workspace
-  #     - root_node_modules:/workspace/node_modules
-  #     - website_node_modules:/workspace/apps/website/node_modules
+  website:
+    build:
+      context: .
+      dockerfile: apps/website/Dockerfile
+    ports:
+      - "127.0.0.1:4200:4200"
+    volumes:
+      - .:/workspace
+      - website_root_node_modules:/workspace/node_modules
+      - website_node_modules:/workspace/apps/website/node_modules
 
-  # overlay:
-  #   # Overlay configuration
-  #   volumes:
-  #     - .:/workspace
-  #     - root_node_modules:/workspace/node_modules
-  #     - overlay_node_modules:/workspace/apps/overlay/node_modules
+  overlay:
+    build:
+      context: .
+      dockerfile: apps/overlay/Dockerfile
+    ports:
+      - "127.0.0.1:5173:5173"
+    volumes:
+      - .:/workspace
+      - overlay_root_node_modules:/workspace/node_modules
+      - overlay_node_modules:/workspace/apps/overlay/node_modules
 
 volumes:
-  root_node_modules:
+  backend_root_node_modules:
   backend_node_modules:
+  website_root_node_modules:
   website_node_modules:
+  overlay_root_node_modules:
   overlay_node_modules:
