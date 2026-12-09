@@ -12,4 +12,4 @@ RUN pnpm --filter @metabyte-game/shared build
 
 WORKDIR /workspace/apps/backend
 
-CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared dev & pnpm exec tsx watch index.ts"]
+CMD ["sh", "-c", "pnpm --filter @metabyte-game/shared dev & pnpm exec tsx watch src/index.ts"]
